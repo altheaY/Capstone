@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANDAUE CITY COLLEGE - Reports</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="reports.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>MANDAUE CITY COLLEGE ASSET FLOW MANAGEMENT SYSTEM</h1>
+            <div class="user-info">
+                <img src="https://ui-avatars.com/api/?name=Admin+User&background=1a6c25&color=fff" alt="Admin User">
+                <span>Admin User</span>
+                <button class="logout-btn" type="button" onclick="window.location.href='index.html'">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="menu-item" onclick="window.location.href='dashboard.html'">
+                    <i class="fas fa-tachometer-alt"></i> 
+                    <span>Dashboard</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='departments.html'">
+                    <i class="fas fa-building"></i> 
+                    <span>Departments</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='borrow-application.html'">
+                    <i class="fas fa-hand-holding-usd"></i> 
+                    <span>Borrow Application</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='borrowed-assets.html'">
+                    <i class="fas fa-laptop"></i> 
+                    <span>Borrowed Assets</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='maintenance.html'">
+                    <i class="fas fa-tools"></i> 
+                    <span>Under Maintenance</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='inactive-assets.html'">
+                    <i class="fas fa-ban"></i> 
+                    <span>Inactive Assets</span>
+                </li>
+                <li class="menu-item active">
+                    <i class="fas fa-chart-bar"></i> 
+                    <span>Reports</span>
+                </li>
+            </ul>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <h2 class="page-title">Reports & Analytics</h2>
+            
+            <div class="reports-grid">
+                <div class="report-card">
+                    <div class="report-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h4>Asset Utilization Report</h4>
+                    <p>Monthly overview of asset usage across departments</p>
+                    <button class="btn btn-primary">Generate Report</button>
+                </div>
+                
+                <div class="report-card">
+                    <div class="report-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h4>Maintenance Summary</h4>
+                    <p>Assets requiring maintenance and repair costs</p>
+                    <button class="btn btn-primary">Generate Report</button>
+                </div>
+                
+                <div class="report-card">
+                    <div class="report-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h4>Department Asset Distribution</h4>
+                    <p>Asset allocation across different departments</p>
+                    <button class="btn btn-primary">Generate Report</button>
+                </div>
+
+                <div class="report-card">
+                    <div class="report-icon">
+                        <i class="fas fa-hand-holding"></i>
+                    </div>
+                    <h4>Borrowing Activity Report</h4>
+                    <p>Track borrowing patterns and return rates</p>
+                    <button class="btn btn-primary">Generate Report</button>
+                </div>
+
+                <div class="report-card">
+                    <div class="report-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h4>Overdue Assets Report</h4>
+                    <p>List of overdue borrowed assets and reminders sent</p>
+                    <button class="btn btn-primary">Generate Report</button>
+                </div>
+
+                <div class="report-card">
+                    <div class="report-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h4>Asset Value Report</h4>
+                    <p>Total asset value and depreciation analysis</p>
+                    <button class="btn btn-primary">Generate Report</button>
+                </div>
+            </div>
+
+            <!-- Recent Reports Section -->
+            <div class="recent-reports">
+                <h3>Recent Reports</h3>
+                <div class="recent-reports-list">
+                    <div class="recent-report-item">
+                        <div class="report-info">
+                            <h5>Monthly Asset Utilization - March 2024</h5>
+                            <p>Generated on March 16, 2024</p>
+                        </div>
+                        <div class="report-actions">
+                            <button class="btn btn-info btn-sm">Download</button>
+                            <button class="btn btn-secondary btn-sm">View</button>
+                        </div>
+                    </div>
+                    
+                    <div class="recent-report-item">
+                        <div class="report-info">
+                            <h5>Maintenance Summary - Q1 2024</h5>
+                            <p>Generated on March 15, 2024</p>
+                        </div>
+                        <div class="report-actions">
+                            <button class="btn btn-info btn-sm">Download</button>
+                            <button class="btn btn-secondary btn-sm">View</button>
+                        </div>
+                    </div>
+                    
+                    <div class="recent-report-item">
+                        <div class="report-info">
+                            <h5>Department Distribution Report - February 2024</h5>
+                            <p>Generated on March 1, 2024</p>
+                        </div>
+                        <div class="report-actions">
+                            <button class="btn btn-info btn-sm">Download</button>
+                            <button class="btn btn-secondary btn-sm">View</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="reports.js"></script>
+</body>
+</html>

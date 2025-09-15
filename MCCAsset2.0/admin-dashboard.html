@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANDAUE CITY COLLEGE - Admin Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>MANDAUE CITY COLLEGE ASSET FLOW MANAGEMENT SYSTEM</h1>
+            <div class="user-info">
+                <img src="https://ui-avatars.com/api/?name=Admin+User&background=b21f1f&color=fff" alt="Admin User">
+                <span>Admin User</span>
+                <button class="logout-btn" type="button" onclick="window.location.href='index.html'">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="menu-item active" onclick="window.location.href='dashboard.html'">
+                    <i class="fas fa-tachometer-alt"></i> 
+                    <span>Dashboard</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='departments.html'">
+                    <i class="fas fa-building"></i> 
+                    <span>Departments</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='borrow-application.html'">
+                    <i class="fas fa-hand-holding-usd"></i> 
+                    <span>Borrow Application</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='borrowed-assets.html'">
+                    <i class="fas fa-laptop"></i> 
+                    <span>Borrowed Assets</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='maintenance.html'">
+                    <i class="fas fa-tools"></i> 
+                    <span>Under Maintenance</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='inactive-assets.html'">
+                    <i class="fas fa-ban"></i> 
+                    <span>Inactive Assets</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='reports.html'">
+                    <i class="fas fa-chart-bar"></i> 
+                    <span>Reports</span>
+                </li>
+            </ul>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Dashboard Overview Section -->
+            <div class="content-section active" id="dashboard">
+                <h2 class="page-title">Dashboard Overview</h2>
+                
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Total Assets</h3>
+                            <p class="stat-number">1,247</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon active">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Active Assets</h3>
+                            <p class="stat-number">1,089</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon borrowed">
+                            <i class="fas fa-hand-holding"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Borrowed</h3>
+                            <p class="stat-number">94</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon maintenance">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Under Maintenance</h3>
+                            <p class="stat-number">64</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activities -->
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <h3>Recent Activities</h3>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <i class="fas fa-plus-circle text-success"></i>
+                                <div class="activity-content">
+                                    <p><strong>New Asset Added</strong></p>
+                                    <span>Dell Laptop - ASSET-2024-001</span>
+                                    <small>2 hours ago</small>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <i class="fas fa-hand-holding text-warning"></i>
+                                <div class="activity-content">
+                                    <p><strong>Asset Borrowed</strong></p>
+                                    <span>Projector - ASSET-2023-045</span>
+                                    <small>4 hours ago</small>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <i class="fas fa-undo text-info"></i>
+                                <div class="activity-content">
+                                    <p><strong>Asset Returned</strong></p>
+                                    <span>Camera - ASSET-2023-032</span>
+                                    <small>6 hours ago</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <h3>Pending Requests</h3>
+                        <div class="request-list">
+                            <div class="request-item">
+                                <div class="request-info">
+                                    <p><strong>Borrow Request</strong></p>
+                                    <span>John Doe - Computer Lab Equipment</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm">Review</button>
+                            </div>
+                            <div class="request-item">
+                                <div class="request-info">
+                                    <p><strong>Maintenance Request</strong></p>
+                                    <span>Projector Room 25 - Repair needed</span>
+                                </div>
+                                <button class="btn btn-warning btn-sm">Assign</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Departments Section -->
+            <div class="content-section" id="departments">
+                <h2 class="page-title">Department Assets</h2>
+                
+                <!-- Search and Filter Section -->
+                <div class="search-section">
+                    <div class="search-container">
+                        <div class="search-bar">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="searchInput" placeholder="Search assets by name, serial number, or department..." aria-label="Search assets">
+                        </div>
+                        
+                        <div class="filter-dropdown">
+                            <select id="departmentFilter" aria-label="Filter by department">
+                                <option value="">All Departments</option>
+                                <option value="technology">School of Technology</option>
+                                <option value="education">School of Education</option>
+                                <option value="business">School of Business</option>
+                                <option value="computer-lab-25">Computer Lab room 25</option>
+                                <option value="computer-lab-22">Computer Lab room 22</option>
+                                <option value="speech-lab">Speech Lab</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-dropdown">
+                            <select id="statusFilter" aria-label="Filter by status">
+                                <option value="">All Status</option>
+                                <option value="active">Active</option>
+                                <option value="maintenance">Under Maintenance</option>
+                                <option value="inactive">Inactive</option>
+                            </select>
+                        </div>
+                        
+                        <button class="btn btn-primary" type="button">
+                            <i class="fas fa-plus"></i> Add Asset
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Assets Table -->
+                <div class="assets-table-container">
+                    <table class="assets-table">
+                        <thead>
+                            <tr>
+                                <th>Serial Number</th>
+                                <th>Name</th>
+                                <th>Department</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>ASSET-2023-001</td>
+                                <td>Dell Optiplex 3070</td>
+                                <td>School of Technology</td>
+                                <td><span class="status-badge status-active">Active</span></td>
+                                <td class="action-buttons">
+                                    <button type="button" class="btn btn-view" aria-label="View asset details">View</button>
+                                    <button type="button" class="btn btn-edit" aria-label="Edit asset">Edit</button>
+                                    <button type="button" class="btn btn-delete" aria-label="Delete asset">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>ASSET-2023-002</td>
+                                <td>Projector Epson EB-980</td>
+                                <td>Computer Lab room 25</td>
+                                <td><span class="status-badge status-maintenance">Under Maintenance</span></td>
+                                <td class="action-buttons">
+                                    <button type="button" class="btn btn-view" aria-label="View asset details">View</button>
+                                    <button type="button" class="btn btn-edit" aria-label="Edit asset">Edit</button>
+                                    <button type="button" class="btn btn-delete" aria-label="Delete asset">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Borrow Requests Section -->
+            <div class="content-section" id="borrow">
+                <h2 class="page-title">Borrow Requests</h2>
+                
+                <div class="requests-container">
+                    <div class="request-card">
+                        <div class="request-header">
+                            <h4>John Doe</h4>
+                            <span class="request-status pending">Pending</span>
+                        </div>
+                        <div class="request-details">
+                            <p><strong>Asset:</strong> Dell Laptop - ASSET-2023-015</p>
+                            <p><strong>Department:</strong> School of Education</p>
+                            <p><strong>Purpose:</strong> Online Teaching</p>
+                            <p><strong>Duration:</strong> 3 days</p>
+                            <p><strong>Date Requested:</strong> March 15, 2024</p>
+                        </div>
+                        <div class="request-actions">
+                            <button class="btn btn-success">Approve</button>
+                            <button class="btn btn-danger">Reject</button>
+                        </div>
+                    </div>
+                    
+                    <div class="request-card">
+                        <div class="request-header">
+                            <h4>Jane Smith</h4>
+                            <span class="request-status approved">Approved</span>
+                        </div>
+                        <div class="request-details">
+                            <p><strong>Asset:</strong> Projector - ASSET-2023-032</p>
+                            <p><strong>Department:</strong> School of Business</p>
+                            <p><strong>Purpose:</strong> Presentation</p>
+                            <p><strong>Duration:</strong> 1 day</p>
+                            <p><strong>Date Approved:</strong> March 14, 2024</p>
+                        </div>
+                        <div class="request-actions">
+                            <button class="btn btn-info">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Borrowed Assets Section -->
+            <div class="content-section" id="borrowed-assets">
+                <h2 class="page-title">Currently Borrowed Assets</h2>
+                
+                <div class="borrowed-table-container">
+                    <table class="assets-table">
+                        <thead>
+                            <tr>
+                                <th>Asset</th>
+                                <th>Borrower</th>
+                                <th>Department</th>
+                                <th>Date Borrowed</th>
+                                <th>Due Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dell Laptop - ASSET-2023-015</td>
+                                <td>John Doe</td>
+                                <td>School of Education</td>
+                                <td>March 15, 2024</td>
+                                <td>March 18, 2024</td>
+                                <td><span class="status-badge status-borrowed">On Time</span></td>
+                                <td class="action-buttons">
+                                    <button type="button" class="btn btn-success">Mark Returned</button>
+                                    <button type="button" class="btn btn-warning">Extend</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Camera - ASSET-2023-028</td>
+                                <td>Mike Johnson</td>
+                                <td>School of Technology</td>
+                                <td>March 10, 2024</td>
+                                <td>March 13, 2024</td>
+                                <td><span class="status-badge status-overdue">Overdue</span></td>
+                                <td class="action-buttons">
+                                    <button type="button" class="btn btn-danger">Send Reminder</button>
+                                    <button type="button" class="btn btn-success">Mark Returned</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>  
+
+            <!-- Maintenance Section -->
+            <div class="content-section" id="maintenance">
+                <h2 class="page-title">Assets Under Maintenance</h2>
+                
+                <div class="maintenance-grid">
+                    <div class="maintenance-card">
+                        <div class="maintenance-header">
+                            <h4>Projector Epson EB-980</h4>
+                            <span class="maintenance-priority high">High Priority</span>
+                        </div>
+                        <div class="maintenance-details">
+                            <p><strong>Serial:</strong> ASSET-2023-002</p>
+                            <p><strong>Issue:</strong> Lamp replacement needed</p>
+                            <p><strong>Technician:</strong> Tech Support Team</p>
+                            <p><strong>Started:</strong> March 12, 2024</p>
+                            <p><strong>Expected Completion:</strong> March 20, 2024</p>
+                        </div>
+                        <div class="maintenance-actions">
+                            <button class="btn btn-success">Mark Complete</button>
+                            <button class="btn btn-info">Update Status</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reports Section -->
+            <div class="content-section" id="reports">
+                <h2 class="page-title">Reports & Analytics</h2>
+                
+                <div class="reports-grid">
+                    <div class="report-card">
+                        <h4>Asset Utilization Report</h4>
+                        <p>Monthly overview of asset usage across departments</p>
+                        <button class="btn btn-primary">Generate Report</button>
+                    </div>
+                    
+                    <div class="report-card">
+                        <h4>Maintenance Summary</h4>
+                        <p>Assets requiring maintenance and repair costs</p>
+                        <button class="btn btn-primary">Generate Report</button>
+                    </div>
+                    
+                    <div class="report-card">
+                        <h4>Department Asset Distribution</h4>
+                        <p>Asset allocation across different departments</p>
+                        <button class="btn btn-primary">Generate Report</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin-dashboard.js"></script>
+</body>
+</html>

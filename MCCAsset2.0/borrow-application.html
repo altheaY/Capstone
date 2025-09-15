@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANDAUE CITY COLLEGE - Borrow Application</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="borrow/borrow.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>MANDAUE CITY COLLEGE ASSET FLOW MANAGEMENT SYSTEM</h1>
+            <div class="user-info">
+                <img src="https://ui-avatars.com/api/?name=Admin+User&background=1a6c25&color=fff" alt="Admin User">
+                <span>Admin User</span>
+                <button class="logout-btn" type="button" onclick="window.location.href='index.html'">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="menu-item" onclick="window.location.href='dashboard.html'">
+                    <i class="fas fa-tachometer-alt"></i> 
+                    <span>Dashboard</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='departments.html'">
+                    <i class="fas fa-building"></i> 
+                    <span>Departments</span>
+                </li>
+                <li class="menu-item active">
+                    <i class="fas fa-hand-holding-usd"></i> 
+                    <span>Borrow Application</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='borrowed-assets.html'">
+                    <i class="fas fa-laptop"></i> 
+                    <span>Borrowed Assets</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='maintenance.html'">
+                    <i class="fas fa-tools"></i> 
+                    <span>Under Maintenance</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='inactive-assets.html'">
+                    <i class="fas fa-ban"></i> 
+                    <span>Inactive Assets</span>
+                </li>
+                <li class="menu-item" onclick="window.location.href='reports.html'">
+                    <i class="fas fa-chart-bar"></i> 
+                    <span>Reports</span>
+                </li>
+            </ul>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <h2 class="page-title">Borrow Requests</h2>
+            
+            <div class="requests-container">
+                <div class="request-card">
+                    <div class="request-header">
+                        <h4>John Doe</h4>
+                        <span class="request-status pending">Pending</span>
+                    </div>
+                    <div class="request-details">
+                        <p><strong>Asset:</strong> Dell Laptop - ASSET-2023-015</p>
+                        <p><strong>Department:</strong> School of Education</p>
+                        <p><strong>Purpose:</strong> Online Teaching</p>
+                        <p><strong>Duration:</strong> 3 days</p>
+                        <p><strong>Date Requested:</strong> March 15, 2024</p>
+                    </div>
+                    <div class="request-actions">
+                        <button class="btn btn-success">Approve</button>
+                        <button class="btn btn-danger">Reject</button>
+                    </div>
+                </div>
+                
+                <div class="request-card">
+                    <div class="request-header">
+                        <h4>Jane Smith</h4>
+                        <span class="request-status approved">Approved</span>
+                    </div>
+                    <div class="request-details">
+                        <p><strong>Asset:</strong> Projector - ASSET-2023-032</p>
+                        <p><strong>Department:</strong> School of Business</p>
+                        <p><strong>Purpose:</strong> Presentation</p>
+                        <p><strong>Duration:</strong> 1 day</p>
+                        <p><strong>Date Approved:</strong> March 14, 2024</p>
+                    </div>
+                    <div class="request-actions">
+                        <button class="btn btn-info">View Details</button>
+                    </div>
+                </div>
+
+                <div class="request-card">
+                    <div class="request-header">
+                        <h4>Mike Johnson</h4>
+                        <span class="request-status pending">Pending</span>
+                    </div>
+                    <div class="request-details">
+                        <p><strong>Asset:</strong> Camera - ASSET-2023-028</p>
+                        <p><strong>Department:</strong> School of Technology</p>
+                        <p><strong>Purpose:</strong> Documentation</p>
+                        <p><strong>Duration:</strong> 5 days</p>
+                        <p><strong>Date Requested:</strong> March 16, 2024</p>
+                    </div>
+                    <div class="request-actions">
+                        <button class="btn btn-success">Approve</button>
+                        <button class="btn btn-danger">Reject</button>
+                    </div>
+                </div>
+
+                <div class="request-card">
+                    <div class="request-header">
+                        <h4>Sarah Wilson</h4>
+                        <span class="request-status rejected">Rejected</span>
+                    </div>
+                    <div class="request-details">
+                        <p><strong>Asset:</strong> Audio System - ASSET-2023-040</p>
+                        <p><strong>Department:</strong> Speech Lab</p>
+                        <p><strong>Purpose:</strong> Event Coverage</p>
+                        <p><strong>Duration:</strong> 2 days</p>
+                        <p><strong>Date Rejected:</strong> March 13, 2024</p>
+                        <p><strong>Reason:</strong> Asset under maintenance</p>
+                    </div>
+                    <div class="request-actions">
+                        <button class="btn btn-info">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="borrow/borrow.js"></script>
+</body>
+</html>
